@@ -7,10 +7,8 @@ An interactive console security assistant powered by Azure OpenAI (GPT-4.1) with
 | Tool | Description | Requires |
 |------|-------------|----------|
 | **Port Scanner** | Scan hosts for open ports with service/version detection | `nmap` |
-| **Log Analyzer** | Detect SQLi, XSS, brute force, path traversal, command injection in logs | — |
 | **SSL/TLS Checker** | Validate certificates, expiry, cipher suites, and TLS versions | — |
 | **CVE Lookup** | Search NIST NVD for known vulnerabilities by software/version | — |
-| **Password Auditor** | Evaluate password strength against security best practices | — |
 | **Web Fuzzer** | Discover hidden directories, files, and endpoints on web apps | `ffuf` |
 | **Parameter Discovery** | Find hidden HTTP parameters on endpoints | `arjun` |
 | **HTTP Prober** | Probe URLs/hosts for live HTTP services with tech detection | `httpx` |
@@ -108,8 +106,6 @@ python3 security_agent.py
 - "Probe these hosts for live HTTP services: example.com, test.com"
 - "Resolve DNS records for example.com — A, MX, AAAA"
 - "Fetch the source of https://example.com and tell me what tech stack it uses"
-- "Analyze these logs: [paste log entries]"
-- "How strong is the password 'MyP@ssw0rd123'?"
 - "What's the security posture of this system?"
 
 ## Disclaimer
